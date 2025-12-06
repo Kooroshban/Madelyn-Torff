@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 10px;
+}
+body {
+  font-family: Nunito;
+  background-color: #f9faff;
+}
+header {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 0 12rem;
+}
+nav {
+  padding: 1.2rem 0;
+  padding-right: 12rem;
+  display: flex;
+  justify-content: space-between;
+  color: #25282b;
+}
+ul {
+  list-style: none;
+}
+h1 {
+  font: 700 6.4rem Playfair Display;
+}
+p {
+  color: #828282;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 150%;
+}
+
+.listh {
+  display: flex;
+  gap: 4.8rem;
+}
+.lip1 {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 28px;
+}
+nav div span {
+  font-weight: 700;
+  font-size: 1.8rem;
+  line-height: 180%;
+}
+.ch {
+  display: flex;
+  /* justify-content: space-between; */
+  gap: 11.2rem;
+}
+.ch div:first-child {
+  padding-bottom: 11.3rem;
+}
+.in {
+  width: 72rem;
+  height: auto;
+}
+.tn h3 {
+  color: #fdc435;
+  font-weight: 700;
+  font-size: 2rem;
+  padding-bottom: 1.2rem;
+}
+.tn h1 {
+  padding-bottom: 32px;
+}
+.tn p {
+  padding-bottom: 3.2rem;
+}
+header button {
+  padding: 8px 24px;
+  border-radius: 8px;
+  border: none;
+  /* font:500 18 Roboto;
+    line-height: 150%; */
+  font-weight: 500;
+  font-size: 18px;
+  font-family: Roboto;
+  box-shadow: 0px 2px 4px #808181;
+}
+.btnn {
+  display: flex;
+  gap: 1.2rem;
+}
+.btnn button:first-child {
+  background-color: #ffcc00;
+}
+.btnn button:last-child {
+  border: 2px solid black;
+}
+/* !main style  */
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8rem;
+}
+h2 {
+  font: 700 48px/72px Playfair Display;
+}
+.title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.title div {
+  width: 10rem;
+  border-bottom: 4px solid #fdc435;
+}
+.content {
+  display: flex;
+
+  justify-content: space-between;
+  max-width: 992px;
+  background-color: white;
+  box-shadow: 6px 0px 64px #7090b01a;
+  border-radius: 2.4rem;
+}
+
+.text-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2.3rem;
+  padding-left: 50.44px;
+  padding-right: 38.88px;
+}
+.text-content p {
+  font-size: 1.8rem;
+}
+.text-content button {
+  border: 1px solid #25282b;
+  border-radius: 24px;
+  padding: 8px 24px;
+  background-color: transparent;
+  font: 500 18px/150% Roboto;
+}
+.s-c-img {
+  width: 524px;
+}
+.s-c-img:nth-child(even) {
+  border-radius: 0 24px 24px 0;
+}
+.s-c-img:nth-child(odd) {
+  border-radius: 24px 0 0 24px;
+}
+footer {
+  margin: 144px 0 56px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+footer div{
+  display: flex;
+  gap: 24px;
+}
+footer p{
+  font: 400 16px Nunito;
+  color: #828282;
+}
